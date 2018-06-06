@@ -12,4 +12,4 @@ Cada página dessa wiki documenta um andar da maquete. Nessas páginas você enc
 4. Upload do código
 5. Demonstração do funcionamento em vídeo/gif
 
-Para ver sobre o primeiro andar, clique aqui.
+Para ver sobre o primeiro andar, [clique aqui](https://github.com/BrinoOficial/MaqueteAutomatizada/wiki/Primeiro-andar).
