@@ -10,5 +10,6 @@ Cada página dessa wiki documenta um andar da maquete. Nessas páginas você enc
 2. Montagem do circuito
 3. Montagem da estrutura
 4. Upload do código
-5. Demonstrção do funcionamento em vídeo/gif
+5. Demonstração do funcionamento em vídeo/gif
 
+Para ver sobre o primeiro andar, clique aqui.
